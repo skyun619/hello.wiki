@@ -16,7 +16,7 @@ Welcome to the hello wiki!
 2. second
 3. third
 * first
- * second
-  * third
- * fourth
+  * second
+    * third
+  * fourth
 
