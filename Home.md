@@ -11,3 +11,12 @@ Welcome to the hello wiki!
 > This is a blockqute.
 
 > This is a blockqute2.
+
+1. first
+2. second
+3. third
+* first
+  * second
+    * third
+ *fourth
+
